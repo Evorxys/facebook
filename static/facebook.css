@@ -1,0 +1,103 @@
+.fb-container {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #f0f2f5;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+.fb-header {
+    font-size: 2em;
+    color: #1877f2;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.fb-post-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+#postInput {
+    flex: 1;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+#postBtn {
+    background: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+.fb-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.fb-post {
+    background: white;
+    border-radius: 6px;
+    padding: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    position: relative;
+}
+.fb-like {
+    color: #1877f2;
+    cursor: pointer;
+    font-size: 0.95em;
+    margin-top: 8px;
+    display: inline-block;
+}
+.fb-like.liked {
+    font-weight: bold;
+}
+.fb-login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+.fb-login-form input[type="email"],
+.fb-login-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease-in-out;
+}
+.fb-login-form input[type="email"]:focus,
+.fb-login-form input[type="password"]:focus {
+    border-color: #1877f2;
+    outline: none;
+}
+.fb-login-form button {
+    width: 100%;
+    background: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 0;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+}
+@media (max-width: 500px) {
+    .fb-container {
+        max-width: 95vw;
+        padding: 10px;
+    }
+    .fb-header {
+        font-size: 1.5em;
+    }
+    .fb-login-form input,
+    .fb-login-form button {
+        font-size: 0.95em;
+        padding: 8px;
+    }
+}
